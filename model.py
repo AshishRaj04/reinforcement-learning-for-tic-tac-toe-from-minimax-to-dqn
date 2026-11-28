@@ -70,8 +70,18 @@ def place_move(board, row, col, player):
     else:
         raise ValueError("Cell Occupied")
 
-# Step 6 - get_legal_moves (not yet solved)
-# TODO: implement
+# Step 6 - get_legal_moves
+import numpy as np
+
+def get_legal_moves(board):
+    """Return a list of (row, col) tuples for all empty cells on the board."""
+    # TODO: scan the 3x3 board in row-major order and collect coords of empties
+    out = []
+    for r in range(len(board)):
+        for c in range(len(board)):
+            if board[r][c] == 0:
+                out.append((r,c))
+    return out
 
 # Step 7 - check_row_win (not yet solved)
 # TODO: implement
