@@ -83,8 +83,16 @@ def get_legal_moves(board):
                 out.append((r,c))
     return out
 
-# Step 7 - check_row_win (not yet solved)
-# TODO: implement
+# Step 7 - check_row_win
+import numpy as np
+
+def check_row_win(board, player):
+    """Return True if `player` has three-in-a-row across any row of `board`."""
+    # TODO: detect whether the given player has three identical marks across any row
+    for r in range(len(board)):
+        if np.all(board[r] == player):
+            return True
+    return False
 
 # Step 8 - check_column_win (not yet solved)
 # TODO: implement
