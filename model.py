@@ -139,8 +139,22 @@ def check_anti_diagonal_win(board, player):
 #             return False
 #     return True
 
-# Step 11 - is_winner (not yet solved)
-# TODO: implement
+# Step 11 - is_winner
+import numpy as np
+
+def is_winner(board, player):
+    """Return True if `player` has three-in-a-row on `board`."""
+    # TODO: combine row, column, and diagonal win checks into a single boolean
+    if check_row_win(board,player):
+        return True
+    elif check_column_win(board,player):
+        return True
+    elif check_main_diagonal_win(board, player):
+        return True
+    elif check_anti_diagonal_win(board, player):
+        return True
+    else:
+        return False
 
 # Step 12 - is_draw (not yet solved)
 # TODO: implement
