@@ -121,8 +121,23 @@ def check_main_diagonal_win(board, player):
             return False
     return True
 
-# Step 10 - check_anti_diagonal_win (not yet solved)
-# TODO: implement
+# Step 10 - check_anti_diagonal_win
+import numpy as np
+
+def check_anti_diagonal_win(board, player):
+    # TODO: return True if `player` occupies all three anti-diagonal cells of the 3x3 board.
+    j = 3
+    for i in range(len(board)):
+        j -= 1
+        if board[i][j] != player:
+            return False
+    return True
+
+
+# for i in range(len(board)):
+#         if board[i][i] != player:
+#             return False
+#     return True
 
 # Step 11 - is_winner (not yet solved)
 # TODO: implement
