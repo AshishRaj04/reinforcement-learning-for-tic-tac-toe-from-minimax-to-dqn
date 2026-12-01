@@ -156,8 +156,20 @@ def is_winner(board, player):
     else:
         return False
 
-# Step 12 - is_draw (not yet solved)
-# TODO: implement
+# Step 12 - is_draw
+import numpy as np
+
+def is_draw(board):
+    """Return True iff the board is full and neither player has won."""
+    # TODO: combine a full-board check with a no-winner check
+    out = get_legal_moves(board)
+    if len(out) != 0:
+        return False
+    else:
+        
+        if (is_winner(board, 1) is False) and (is_winner(board, -1) is False):
+            return True
+        return False
 
 # Step 13 - get_game_status (not yet solved)
 # TODO: implement
